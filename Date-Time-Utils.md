@@ -1,4 +1,3 @@
-## Date Time Utils
 Collection of util methods to provide common formatting and stuff done on date time values.
 
 ## formatDate
